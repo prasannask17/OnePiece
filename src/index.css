@@ -1,13 +1,15 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes boatFloat {
+  0%   { transform: translate(-50%, 0px) rotate(0deg); }
+  25%  { transform: translate(-48%, -4px) rotate(1deg); }
+  50%  { transform: translate(-50%, 0px) rotate(0deg); }
+  75%  { transform: translate(-52%, -4px) rotate(-1deg); }
+  100% { transform: translate(-50%, 0px) rotate(0deg); }
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.boat-float {
+  animation: boatFloat 4s ease-in-out infinite;
 }
